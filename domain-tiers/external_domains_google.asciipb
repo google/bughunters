@@ -891,10 +891,6 @@ domain: {
   tier: TIER2
 }
 domain: {
-  fqdn: "gamesnacks.com"
-  tier: TIER2
-}
-domain: {
   fqdn: "accelerator.google.com"
   tier: TIER2
 }
@@ -1631,6 +1627,10 @@ domain: {
   tier: TIER3
 }
 domain: {
+  fqdn: "gamesnacks.com"
+  tier: TIER3
+}
+domain: {
   fqdn: "gandalfservice.com"
   tier: TIER3
 }
@@ -2222,6 +2222,10 @@ domain: {
 }
 domain: {
   fqdn: "cloudconnect.goog"
+  tier: TIER4
+}
+domain: {
+  fqdn: "mcptoolbox.goog"
   tier: TIER4
 }
 domain: {
