@@ -1,8 +1,13 @@
 # Patch Rewards Program Scope
 
-Last updated: 2025-01-09
+Last updated: 2026-12-07
 
 For additional information: https://bughunters.google.com/open-source-security/patch-rewards
+
+At this time, we are only accepting reports for patches in Tier 1 projects, as
+well as patches that fix an issue reported by Google. This is a temporary pause
+while we evaluate changes to the program, and we commit to giving an update in
+Q1 2027.
 
 Currently, the projects in-scope are as follows:
 
@@ -106,6 +111,8 @@ Package                                                                         
 [zstdlib](https://github.com/facebook/zstd)                                                    | 1/2025          | Widespread decompression libraries
 [bz2lib](https://sourceware.org/git/bzip2.git)                                                 | 1/2025          | Widespread decompression libraries
 
-## Tier 2
-
--   [Projects integrated into OSS-Fuzz](https://github.com/google/oss-fuzz/tree/master/projects)
+Also, any patches in any open-source project that fix a **security vulnerability
+reported by Google** (such as from 
+[Project Zero](https://googleprojectzero.blogspot.com/)) will be treated as
+Tier 1. When submitting, please include a link or reference ID for the
+vulnerability report.
