@@ -1,4 +1,9 @@
 domain: {
+  fqdn: "howie.ai"
+  tier: TIER0
+  propagate_tier_to_direct_subdomains: true
+}
+domain: {
   fqdn: "admin.pring.app"
   tier: TIER0
 }
@@ -149,6 +154,10 @@ domain: {
   tier: TIER1
 }
 domain: {
+  fqdn: "howiemail.co"
+  tier: TIER1
+}
+domain: {
   fqdn: "passbolt.siemplify.co"
   tier: TIER1
 }
@@ -294,6 +303,10 @@ domain: {
 }
 domain: {
   fqdn: "apigee.google.com"
+  tier: TIER1
+}
+domain: {
+  fqdn: "blue.howie.com"
   tier: TIER1
 }
 domain: {
@@ -1345,7 +1358,15 @@ domain: {
   tier: TIER3
 }
 domain: {
+  fqdn: "3030labs.co"
+  tier: TIER3
+}
+domain: {
   fqdn: "fpat.co"
+  tier: TIER3
+}
+domain: {
+  fqdn: "howie.co"
   tier: TIER3
 }
 domain: {
@@ -2163,7 +2184,15 @@ domain: {
   tier: TIER3
 }
 domain: {
+  fqdn: "howie.com"
+  tier: TIER3
+}
+domain: {
   fqdn: "idahoedtrends.com"
+  tier: TIER3
+}
+domain: {
+  fqdn: "internethistorycalendar.com"
   tier: TIER3
 }
 domain: {
@@ -3053,6 +3082,10 @@ domain: {
 }
 domain: {
   fqdn: "mwise.mandiant.com"
+  tier: TIER4
+}
+domain: {
+  fqdn: "securefile.mandiant.com"
   tier: TIER4
 }
 domain: {

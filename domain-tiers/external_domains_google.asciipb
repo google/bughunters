@@ -707,6 +707,10 @@ domain: {
   tier: TIER2
 }
 domain: {
+  fqdn: "miniapps.google.com"
+  tier: TIER2
+}
+domain: {
   fqdn: "news.google.com"
   tier: TIER2
 }
