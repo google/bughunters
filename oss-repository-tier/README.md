@@ -28,7 +28,6 @@ For more information on tiers and reward amounts, please see
 | https://github.com/golang/tools                                         | OT0  |
 | https://github.com/google/gson                                          | OT0  |
 | https://github.com/google/guava                                         | OT0  |
-| https://github.com/google/gvisor                                        | OT0  |
 | https://github.com/openthread/openthread                                | OT0  |
 | https://github.com/protocolbuffers/protobuf                             | OT0  |
 | https://github.com/tink-crypto/tink-cc                                  | OT0  |

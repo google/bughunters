@@ -59,11 +59,6 @@ repository {
   product_vuln_scope: SCOPE_OSS_VRP
 }
 repository {
-  url: "https://github.com/google/gvisor"
-  tier: TIER_OT0
-  product_vuln_scope: SCOPE_OSS_VRP
-}
-repository {
   url: "https://github.com/flutter/flutter"
   tier: TIER_OT0
   product_vuln_scope: SCOPE_OSS_VRP
