@@ -323,10 +323,6 @@ product {
   hostnames: "connectors.googleapis.com"
 }
 product {
-  name: "Investigator AI"
-  tier: IT2
-}
-product {
   name: "Managed Service for Microsoft Active Directory"
   tier: IT2
   hostnames: "managedidentities.googleapis.com"
