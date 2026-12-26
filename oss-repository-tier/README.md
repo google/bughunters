@@ -74,7 +74,6 @@ For more information on tiers and reward amounts, please see
 | https://github.com/keras-team/tf-keras                                  | OT1  |
 | https://github.com/openxla/xla                                          | OT1  |
 | https://github.com/project-oak/oak                                      | OT1  |
-| https://github.com/shaka-project/shaka-player                           | OT1  |
 | https://github.com/tensorflow/models                                    | OT1  |
 | https://github.com/tensorflow/serving                                   | OT1  |
 | https://github.com/tensorflow/tensorflow                                | OT1  |
